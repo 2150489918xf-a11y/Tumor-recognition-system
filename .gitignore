@@ -1,0 +1,48 @@
+# Node modules
+**/node_modules/
+
+# Build files
+**/dist/
+**/build/
+
+# Environment variables
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# IDE files
+**/.idea/
+**/.vscode/
+**/*.swp
+**/*.swo
+**/*~
+
+# OS files
+**/.DS_Store
+**/Thumbs.db
+
+# Log files
+**/logs
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/lerna-debug.log*
+
+# Test coverage
+**/coverage/
+**/*.lcov
+
+# Temporary files
+**/*.tmp
+**/*.temp
+
+# Virtual environment
+**/venv/
+**/env/
+**/env.local/
+
+# Uploads directory
+**/uploads/

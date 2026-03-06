@@ -1,0 +1,32 @@
+{
+  "architecture": "efficientvit_m0",
+  "num_classes": 1000,
+  "num_features": 192,
+  "pretrained_cfg": {
+    "tag": "r224_in1k",
+    "custom_load": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "fixed_input_size": false,
+    "interpolation": "bicubic",
+    "crop_pct": 0.875,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": null,
+    "first_conv": "patch_embed.conv1.conv",
+    "classifier": "head.linear"
+  }
+}
